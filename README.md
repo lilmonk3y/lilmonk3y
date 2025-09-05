@@ -2,8 +2,8 @@
 
 I'm a Back-End software developer that likes to try some Front-End projects. I created an [about me website](https://lilmonk3y.github.io/my_website/) that I would love you to visit.
 
-Ex-[Mercado Libre](mercadolibre.com).
-Ex-[Innovid](innovid.com).
+Ex-[Mercado Libre](https://mercadolibre.com/).
+Ex-[Innovid](https://www.innovid.com).
 Looking for new chanllenges, so feel free to reach me out by [email](mailto:christiannahuelrivera@gmail.com) or on my [LinkedIn](https://www.linkedin.com/in/cnrivera/?locale=en_US).
 
 

@@ -1,10 +1,13 @@
 ## Hi there 👋
 
+I'm a Back-End software developer that likes to try some Front-End projects. I created an [about me website](https://lilmonk3y.github.io/my_website/) that I would love you to visit.
+
+Ex-[Mercado Libre](mercadolibre.com).
+Ex-[Innovid](innovid.com).
+Looking for new chanllenges, so feel free to reach me out by [email](mailto:christiannahuelrivera@gmail.com) or on my [LinkedIn](https://www.linkedin.com/in/cnrivera/?locale=en_US).
+
+
 <!--
-**lilmonk3y/lilmonk3y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
